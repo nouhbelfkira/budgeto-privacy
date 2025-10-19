@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Budgeto – Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --fg:#1f2937; --muted:#6b7280; --card:#ffffff; --bg:#f8fafc; --accent:#0ea5e9;
+    }
+    body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif}
+    .wrap{max-width:860px;margin:40px auto;padding:0 16px}
+    .card{background:var(--card);border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.06);padding:24px}
+    h1{font-size:28px;margin:0 0 8px}
+    h2{font-size:20px;margin:24px 0 8px}
+    h3{font-size:16px;margin:20px 0 6px}
+    p, li{color:var(--fg)}
+    .muted{color:var(--muted)}
+    .lang-tabs{display:flex;gap:8px;margin:16px 0 0}
+    .lang-tabs a{padding:6px 10px;border-radius:999px;text-decoration:none;border:1px solid #e5e7eb;color:var(--fg)}
+    .lang-tabs a.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .section{display:none}
+    .section.active{display:block}
+    code{background:#f1f5f9;padding:2px 6px;border-radius:6px}
+  </style>
+  <script>
+    function setLang(l){
+      document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+      document.getElementById('sec-'+l).classList.add('active');
+      document.querySelectorAll('.lang-tabs a').forEach(a=>a.classList.remove('active'));
+      document.getElementById('tab-'+l).classList.add('active');
+      history.replaceState(null, '', '#'+l);
+    }
+    window.addEventListener('DOMContentLoaded', ()=>{
+      const l = location.hash.replace('#','') || 'en';
+      setLang(l);
+    });
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Budgeto – Privacy Policy</h1>
+      <p class="muted">Last updated: <span id="d"></span></p>
+      <div class="lang-tabs">
+        <a id="tab-en" href="#en" onclick="setLang('en');return false;" class="active">English</a>
+        <a id="tab-fr" href="#fr" onclick="setLang('fr');return false;">Français</a>
+        <a id="tab-ar" href="#ar" onclick="setLang('ar');return false;">العربية</a>
+      </div>
+
+      <!-- EN -->
+      <div id="sec-en" class="section active">
+        <h2>Overview</h2>
+        <p><strong>Budgeto</strong> is a personal budgeting app. Your data is stored <strong>locally on your device</strong> using on-device storage. We do not operate a backend server, and your data is not uploaded or shared with us.</p>
+
+        <h2>Data We Process</h2>
+        <ul>
+          <li><strong>Budget & transactions</strong> (titles, amounts, dates, categories): stored locally on your device.</li>
+          <li><strong>Settings</strong> (currency, language, preferences): stored locally.</li>
+          <li><strong>Optional reminders</strong> (notifications schedule & status): stored locally.</li>
+        </ul>
+
+        <h2>How We Use Data</h2>
+        <ul>
+          <li>Display and manage your budgets and transactions.</li>
+          <li>Provide optional local notifications (e.g., daily/weekly budgeting reminders).</li>
+          <li>Export files (PDF/Excel) on your device upon your request.</li>
+        </ul>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong>Notifications</strong>: to deliver local reminders you enable.</li>
+          <li><strong>Storage / Files</strong> (via system pickers): to save/open exports that you generate.</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>We do <strong>not</strong> sell, rent, or share your personal data. We do not use third-party analytics or advertising SDKs.</p>
+
+        <h2>Data Retention & Control</h2>
+        <ul>
+          <li>All app data remains on your device until you delete it.</li>
+          <li>You can delete items inside the app, clear app data from system settings, or uninstall the app to remove all data.</li>
+          <li>Exported files you generate remain wherever you save them.</li>
+        </ul>
+
+        <h2>Children’s Privacy</h2>
+        <p>Budgeto is not directed to children under the age of 13. If you are a parent/guardian and believe a child provided data in the app, you can remove it directly on the device.</p>
+
+        <h2>International Transfers</h2>
+        <p>No data transfer occurs because data stays on your device.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this policy to reflect improvements. Material changes will be reflected by updating the date above.</p>
+
+        <h2>Contact</h2>
+        <p>If you have questions, contact us at: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      </div>
+
+      <!-- FR -->
+      <div id="sec-fr" class="section">
+        <h2>Présentation</h2>
+        <p><strong>Budgeto</strong> est une application de gestion de budget. Vos données sont <strong>stockées localement</strong> sur votre appareil. Nous n’exploitons aucun serveur distant et vos données ne sont ni téléversées ni partagées avec nous.</p>
+
+        <h2>Données traitées</h2>
+        <ul>
+          <li><strong>Budgets & transactions</strong> (intitulés, montants, dates, catégories) : stockés localement.</li>
+          <li><strong>Paramètres</strong> (devise, langue, préférences) : stockés localement.</li>
+          <li><strong>Rappels optionnels</strong> (planification des notifications et statut) : stockés localement.</li>
+        </ul>
+
+        <h2>Utilisation des données</h2>
+        <ul>
+          <li>Afficher et gérer vos budgets et transactions.</li>
+          <li>Fournir des notifications locales optionnelles (rappels quotidiens/hebdomadaires).</li>
+          <li>Exporter des fichiers (PDF/Excel) à votre demande sur l’appareil.</li>
+        </ul>
+
+        <h2>Autorisations</h2>
+        <ul>
+          <li><strong>Notifications</strong> : pour envoyer les rappels locaux que vous activez.</li>
+          <li><strong>Stockage/Fichiers</strong> : pour enregistrer/ouvrir les exports que vous générez.</li>
+        </ul>
+
+        <h2>Partage des données</h2>
+        <p>Nous ne vendons, ne louons et ne partageons <strong>aucune</strong> donnée personnelle. Nous n’utilisons ni analytics tiers ni SDK publicitaires.</p>
+
+        <h2>Conservation & contrôle</h2>
+        <ul>
+          <li>Toutes les données restent sur votre appareil jusqu’à leur suppression.</li>
+          <li>Vous pouvez supprimer des éléments dans l’application, effacer les données de l’application (paramètres système) ou désinstaller l’application.</li>
+          <li>Les fichiers exportés restent là où vous les enregistrez.</li>
+        </ul>
+
+        <h2>Enfants</h2>
+        <p>Budgeto n’est pas destiné aux enfants de moins de 13 ans.</p>
+
+        <h2>Transferts internationaux</h2>
+        <p>Aucun transfert : les données restent sur l’appareil.</p>
+
+        <h2>Modifications</h2>
+        <p>Cette politique peut évoluer. La date ci-dessus sera mise à jour en cas de changement notable.</p>
+
+        <h2>Contact</h2>
+        <p>Questions : <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      </div>
+
+      <!-- AR -->
+      <div id="sec-ar" class="section" dir="rtl">
+        <h2>نظرة عامة</h2>
+        <p>‏<strong>Budgeto</strong> هو تطبيق لإدارة الميزانية الشخصية. يتم <strong>تخزين بياناتك محليًا</strong> على جهازك. لا نُشغِّل خادمًا خلفيًا، ولا يتم رفع بياناتك إلينا أو مشاركتها معنا.</p>
+
+        <h2>البيانات التي نعالجها</h2>
+        <ul>
+          <li><strong>الميزانية والمعاملات</strong> (العناوين، المبالغ، التواريخ، الفئات): تُخزَّن محليًا على الجهاز.</li>
+          <li><strong>الإعدادات</strong> (العملة، اللغة، التفضيلات): تُخزَّن محليًا.</li>
+          <li><strong>التنبيهات الاختيارية</strong> (جدولة الإشعارات وحالتها): تُخزَّن محليًا.</li>
+        </ul>
+
+        <h2>كيفية استخدام البيانات</h2>
+        <ul>
+          <li>عرض ميزانيتك ومعاملاتك وإدارتها.</li>
+          <li>تقديم إشعارات محلية اختيارية (مثل تذكيرات يومية/أسبوعية).</li>
+          <li>تصدير ملفات (PDF/Excel) على جهازك عند طلبك.</li>
+        </ul>
+
+        <h2>الأذونات</h2>
+        <ul>
+          <li><strong>الإشعارات</strong>: لإرسال التذكيرات المحلية التي تقوم بتمكينها.</li>
+          <li><strong>التخزين/الملفات</strong>: لحفظ/فتح ملفات التصدير التي تُنشئها.</li>
+        </ul>
+
+        <h2>مشاركة البيانات</h2>
+        <p>لا نقوم <strong>ببيع</strong> أو <strong>تأجير</strong> أو <strong>مشاركة</strong> بياناتك الشخصية. ولا نستخدم تحليلات أو إعلانات لطرف ثالث.</p>
+
+        <h2>الاحتفاظ بالبيانات والتحكم بها</h2>
+        <ul>
+          <li>تبقى جميع بيانات التطبيق على جهازك حتى تقوم بحذفها.</li>
+          <li>يمكنك حذف العناصر داخل التطبيق، أو مسح بيانات التطبيق من إعدادات النظام، أو إلغاء تثبيت التطبيق.</li>
+          <li>تظل الملفات المصدَّرة حيث قمت بحفظها.</li>
+        </ul>
+
+        <h2>خصوصية الأطفال</h2>
+        <p>التطبيق غير موجّه للأطفال دون 13 عامًا.</p>
+
+        <h2>نقل البيانات دوليًا</h2>
+        <p>لا يوجد نقل دولي للبيانات لأنها تبقى على جهازك.</p>
+
+        <h2>التغييرات</h2>
+        <p>قد نقوم بتحديث هذه السياسة، وسيتم تحديث التاريخ أعلاه عند حدوث تغييرات جوهرية.</p>
+
+        <h2>اتصل بنا</h2>
+        <p>للاستفسارات: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      </div>
+    </div>
+  </div>
+  <script>
+    document.getElementById('d').textContent = new Date().toISOString().slice(0,10);
+  </script>
+</body>
+</html>
